@@ -1,6 +1,6 @@
 # Welcome to BetrFood Wiki
 
-BetrFood is a social media platform dedicated to food content, combining Instagram/TikTok-style posts with community discussions, AI-powered meal planning, and personalized dietary management.
+BetrFood is a social media platform dedicated to food content, combining Instagram/TikTok-style posts with AI-powered meal planning and personalized dietary management.
 
 ## Documentation Overview
 
@@ -21,10 +21,10 @@ This wiki contains comprehensive documentation for the BetrFood project:
 1. **Content Posting & Feed** - Share photos, videos, and recipes with the community
 2. **Search & Discovery** - Find recipes, users, and trending content
 3. **Social Features** - Follow users, engage with content, and build your network
-4. **Community Discussions** - Reddit-style communities for food topics
-5. **AI Chatbot** - Get food information, recipe suggestions, and cooking help
-6. **Profile Management** - Customize your profile and dietary preferences
-7. **AI Meal Planning** - Generate personalized meal plans from posts
+4. **AI Chatbot** - Get food information, recipe suggestions, and cooking help
+5. **Profile Management** - Customize your profile and dietary preferences
+6. **AI Meal Planning** - Generate personalized meal plans from posts
+7. **Shopping Lists** - Auto-generate shopping lists from meal plans
 
 ### Technical Stack
 
@@ -41,7 +41,7 @@ See the complete [Product Roadmap](Product-Roadmap) for detailed milestones and 
 Foundation, authentication, health profiles, social feed, user profiles, basic interactions
 
 ### Phase 2 - Core Features (Months 7-12)
-Communities & discussions, search & discovery, AI chatbot, meal planning, shopping lists
+Advanced search & discovery, AI chatbot, meal planning, shopping lists, pantry management
 
 ### Phase 3 - Advanced Features (Months 13-18)
 Notifications, messaging, settings, gamification, analytics, integrations, monetization

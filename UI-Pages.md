@@ -52,7 +52,7 @@ Present on most screens with 5 tabs:
 - Home (Feed)
 - Search/Explore
 - Create Post (+)
-- Communities
+- Messages
 - Profile
 
 ---
@@ -265,71 +265,9 @@ Present on most screens with 5 tabs:
 
 ---
 
-## Communities
-
-### 34. Communities Home Screen
-- Joined communities list
-- Discover communities section
-- Search communities
-- Create community button
-- Trending communities
-
-### 35. Community Detail Screen
-- Community header:
-  - Cover image
-  - Community name and description
-  - Member count
-  - Join/Joined button
-  - Share button
-- Tab navigation:
-  - Posts (Hot, New, Top)
-  - About
-  - Rules
-- Create post FAB (Floating Action Button)
-
-### 36. Community Post Detail Screen
-- Original post with text and images
-- Upvote/downvote buttons with count
-- Comments section
-- Share and save buttons
-- Post flair display
-
-### 37. Create Community Post Screen
-- Title input
-- Body text input
-- Add images option
-- Flair selection
-- Community rules reminder
-- Post button
-
-### 38. Create Community Screen
-- Community name input
-- Description text area
-- Category selection
-- Cover image upload
-- Community rules input
-- Privacy settings (public/private)
-- Create button
-
-### 39. Community Settings Screen (Moderators)
-- Edit community info
-- Manage rules
-- Moderate posts
-- Ban users
-- View reports
-- Community analytics
-
-### 40. Community Search Results Screen
-- List of matching communities
-- Community preview cards
-- Join buttons
-- Filter by category
-
----
-
 ## AI Chatbot
 
-### 41. AI Chatbot Screen
+### 34. AI Chatbot Screen
 - Chat interface
 - Message bubbles
 - Text input field
@@ -338,14 +276,14 @@ Present on most screens with 5 tabs:
 - Clear chat option
 - Chat history access
 
-### 42. AI Chat with Post Context Screen
+### 35. AI Chat with Post Context Screen
 - Post preview at top
 - Chat interface below
 - Context-aware suggestions
 - "Add to Meal Plan" quick action
 - "Save Recipe" quick action
 
-### 43. Chat History Screen
+### 36. Chat History Screen
 - List of previous conversations
 - Conversation previews
 - Search chat history
@@ -355,14 +293,14 @@ Present on most screens with 5 tabs:
 
 ## Meal Planning
 
-### 44. Meal Plans Home Screen
+### 37. Meal Plans Home Screen
 - Current active meal plan card
 - Upcoming meals preview
 - Past meal plans list
 - Create new meal plan button
 - Calendar view toggle
 
-### 45. Create Meal Plan Screen (from Post)
+### 38. Create Meal Plan Screen (from Post)
 - Selected post preview
 - Meal type selection (breakfast, lunch, dinner)
 - Date picker
@@ -370,7 +308,7 @@ Present on most screens with 5 tabs:
 - Dietary substitutions toggle
 - Generate plan button
 
-### 46. Create Custom Meal Plan Screen
+### 39. Create Custom Meal Plan Screen
 - Select multiple posts
 - Drag and drop to calendar
 - AI suggestion button
@@ -378,7 +316,7 @@ Present on most screens with 5 tabs:
 - Nutritional goals consideration
 - Generate button
 
-### 47. Meal Plan Detail Screen
+### 40. Meal Plan Detail Screen
 - Weekly calendar view
 - Daily meal cards
 - Nutritional summary
@@ -387,14 +325,14 @@ Present on most screens with 5 tabs:
 - Edit meal plan button
 - Start cooking mode
 
-### 48. Meal Plan Calendar View
+### 41. Meal Plan Calendar View
 - Month/week calendar
 - Meal indicators on dates
 - Tap date to see meals
 - Add meal button
 - Navigate months
 
-### 49. Shopping List Screen
+### 42. Shopping List Screen
 - Ingredients grouped by category
 - Checkboxes to mark purchased
 - Quantity adjustments
@@ -402,14 +340,14 @@ Present on most screens with 5 tabs:
 - Share list
 - Export to grocery apps
 
-### 50. Meal Prep Instructions Screen
+### 43. Meal Prep Instructions Screen
 - Step-by-step prep schedule
 - Time estimates
 - Check off completed steps
 - Batch cooking tips
 - Make-ahead suggestions
 
-### 51. Cooking Mode Screen
+### 44. Cooking Mode Screen
 - Full-screen recipe view
 - Large text for easy reading
 - Voice control
@@ -417,14 +355,14 @@ Present on most screens with 5 tabs:
 - Step-by-step navigation
 - Keep screen awake
 
-### 52. Nutritional Overview Screen
+### 45. Nutritional Overview Screen
 - Daily calorie breakdown chart
 - Macro nutrient pie charts
 - Weekly nutrition trends
 - Goal progress indicators
 - Detailed nutrient list
 
-### 53. Saved Meal Plans Screen
+### 46. Saved Meal Plans Screen
 - Grid/list of saved plans
 - Plan preview cards
 - Reuse plan button
@@ -435,7 +373,7 @@ Present on most screens with 5 tabs:
 
 ## Notifications
 
-### 54. Notifications Screen
+### 47. Notifications Screen
 - Tabbed notifications:
   - All
   - Likes
@@ -454,7 +392,7 @@ Present on most screens with 5 tabs:
 
 ## Settings & Account
 
-### 55. Settings Home Screen
+### 48. Settings Home Screen
 - Account section
 - Privacy and security
 - Notifications
@@ -464,14 +402,14 @@ Present on most screens with 5 tabs:
 - Help and support
 - Log out
 
-### 56. Account Settings Screen
+### 49. Account Settings Screen
 - Email/phone
 - Change password
 - Connected accounts
 - Delete account
 - Download data
 
-### 57. Privacy Settings Screen
+### 50. Privacy Settings Screen
 - Profile visibility
 - Post visibility
 - Story settings
@@ -480,7 +418,7 @@ Present on most screens with 5 tabs:
 - Blocked accounts
 - Muted accounts
 
-### 58. Notification Settings Screen
+### 51. Notification Settings Screen
 - Push notifications toggle
 - Likes and comments
 - New followers
@@ -488,30 +426,30 @@ Present on most screens with 5 tabs:
 - Meal plan reminders
 - Newsletter subscription
 
-### 59. Appearance Settings Screen
+### 52. Appearance Settings Screen
 - Light/dark/auto theme
 - Font size
 - Display language
 - Date and time format
 
-### 60. Accessibility Settings Screen
+### 53. Accessibility Settings Screen
 - Screen reader support
 - High contrast mode
 - Reduce motion
 - Captions and subtitles
 - Text size adjustment
 
-### 61. Blocked Accounts Screen
+### 54. Blocked Accounts Screen
 - List of blocked users
 - Unblock option
 - Search blocked accounts
 
-### 62. Muted Accounts Screen
+### 55. Muted Accounts Screen
 - List of muted users
 - Unmute option
 - Mute duration settings
 
-### 63. Help & Support Screen
+### 56. Help & Support Screen
 - FAQ section
 - Contact support
 - Report a problem
@@ -519,13 +457,13 @@ Present on most screens with 5 tabs:
 - Terms of service
 - Privacy policy
 
-### 64. Report Problem Screen
+### 57. Report Problem Screen
 - Problem category selection
 - Description text area
 - Attach screenshots
 - Submit button
 
-### 65. About Screen
+### 58. About Screen
 - App version
 - Credits
 - Open source licenses
@@ -535,54 +473,54 @@ Present on most screens with 5 tabs:
 
 ## Additional Screens
 
-### 66. Stories Viewer Screen
+### 59. Stories Viewer Screen
 - Full-screen story playback
 - Tap left/right to navigate
 - Progress bars at top
 - Story reactions
 - Swipe up for more info
 
-### 67. Create Story Screen
+### 60. Create Story Screen
 - Camera interface
 - Story filters and effects
 - Text and stickers
 - Drawing tools
 - Share to story button
 
-### 68. Saved Posts Screen
+### 61. Saved Posts Screen
 - Grid of saved posts
 - Create collections
 - Organize by collection
 - Remove from saved
 
-### 69. Collections Screen
+### 62. Collections Screen
 - List of post collections
 - Collection covers
 - Create new collection
 - Edit/delete collections
 
-### 70. Collection Detail Screen
+### 63. Collection Detail Screen
 - Collection name and description
 - Grid of posts in collection
 - Add more posts
 - Share collection
 - Edit collection
 
-### 71. Share Sheet
+### 64. Share Sheet
 - Share to other apps
 - Share to BetrFood communities
 - Share to stories
 - Copy link
 - Send to friends (in-app)
 
-### 72. Direct Messages Screen
+### 65. Direct Messages Screen
 - Conversation list
 - Message previews
 - Unread indicators
 - New message button
 - Search conversations
 
-### 73. Conversation Screen
+### 66. Conversation Screen
 - Message thread
 - Text input
 - Send photos/videos
@@ -590,28 +528,28 @@ Present on most screens with 5 tabs:
 - Voice messages
 - Message reactions
 
-### 74. User Suggestions Screen
+### 67. User Suggestions Screen
 - Suggested users to follow
 - Based on interests
 - Mutual followers
 - Popular in your area
 - Dismiss suggestions
 
-### 75. Analytics Dashboard Screen (Creators)
+### 68. Analytics Dashboard Screen (Creators)
 - Post performance metrics
 - Follower growth chart
 - Engagement rate
 - Top performing posts
 - Audience demographics
 
-### 76. Error/Empty States
+### 69. Error/Empty States
 - No internet connection
 - Content not available
 - No posts yet
 - No followers yet
 - Search no results
 
-### 77. Loading States
+### 70. Loading States
 - Splash screen
 - Feed loading skeleton
 - Profile loading skeleton
@@ -619,18 +557,18 @@ Present on most screens with 5 tabs:
 
 ---
 
-## Total Screen Count: 77 Unique UI Pages
+## Total Screen Count: 70 Unique UI Pages
 
 ## Screen Priority Levels
 
 ### Phase 1 - MVP (Essential)
-Screens: 1-3, 8-13, 19-20, 24-25, 41, 44-49, 54-55, 76-77
+Screens: 1-3, 8-13, 19-20, 24-25, 34, 37-42, 47-48, 69-70
 
 ### Phase 2 - Core Features
-Screens: 4-7, 14-18, 21-23, 26-33, 34-40, 50-53, 56-60
+Screens: 4-7, 14-18, 21-23, 26-33, 43-46, 49-53
 
 ### Phase 3 - Enhanced Features
-Screens: 42-43, 61-75
+Screens: 35-36, 54-68
 
 ## Navigation Flow Summary
 
@@ -640,10 +578,10 @@ Screens: 42-43, 61-75
 - Feed browsing → Post detail → Comments → Profile
 - Search → Results → Filters → Post detail
 - Create → Editor → Caption → Post
-- Communities → Community detail → Create post
 - Profile → Edit profile → Dietary preferences
 - Post → Create meal plan → Meal plan detail → Shopping list → Cooking mode
 - AI Chatbot → Context chat → Save to meal plan
+- Direct messages → Conversation → Share recipes
 
 ---
 

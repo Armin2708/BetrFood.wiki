@@ -1,7 +1,7 @@
 # BetrFood - Feature Specification
 
 ## Overview
-BetrFood is a social media platform dedicated to food content, combining Instagram/TikTok-style posts with community discussions, AI-powered meal planning, and personalized dietary management.
+BetrFood is a social media platform dedicated to food content, combining Instagram/TikTok-style posts with AI-powered meal planning and personalized dietary management.
 
 > **Note**: This document provides a high-level feature overview. For detailed implementation breakdown with milestones, epics, and user stories, see the [Product Roadmap](Product-Roadmap).
 
@@ -72,37 +72,11 @@ BetrFood is a social media platform dedicated to food content, combining Instagr
 - New followers
 - Likes and comments on your posts
 - Mentions and tags
-- Community discussion replies
+- Direct messages
 
 ---
 
-## 4. Community Discussions (Subreddit-Style)
-
-### Discussion Boards
-- **Topic-Based Communities**: Communities organized by:
-  - Cuisine types (Italian Food, Asian Cuisine, etc.)
-  - Dietary preferences (Vegan Living, Keto Community, etc.)
-  - Cooking techniques (Baking, Grilling, etc.)
-  - Local food scenes (NYC Food, Tokyo Eats, etc.)
-
-### Discussion Features
-- **Create Posts**: Text posts with optional images
-- **Upvote/Downvote**: Community-driven content ranking
-- **Threaded Comments**: Multi-level comment discussions
-- **Sort Options**: Hot, New, Top, Controversial
-- **Moderation**: Community moderators and reporting system
-- **Pinned Posts**: Important community announcements
-- **Flair System**: Tag posts with relevant categories
-
-### Community Management
-- Join/Leave communities
-- Create new communities
-- Community rules and guidelines
-- Moderator tools for community creators
-
----
-
-## 5. AI Chatbot for Food
+## 4. AI Chatbot for Food
 
 ### Food Information
 - **Ingredient Information**: Nutritional facts, origins, seasonality
@@ -125,7 +99,7 @@ BetrFood is a social media platform dedicated to food content, combining Instagr
 
 ---
 
-## 6. Profile Management
+## 5. Profile Management
 
 ### User Profile
 - **Profile Picture & Bio**: Customize your presence
@@ -165,7 +139,7 @@ BetrFood is a social media platform dedicated to food content, combining Instagr
 
 ---
 
-## 7. AI Meal Planning
+## 6. AI Meal Planning
 
 ### Meal Plan Generation from Posts
 - **One-Click Meal Plans**: Generate meal plan from any post
@@ -212,7 +186,7 @@ BetrFood is a social media platform dedicated to food content, combining Instagr
 
 ---
 
-## 8. Additional Features
+## 7. Additional Features
 
 ### Collaboration
 - **Cooking Together**: Invite followers to cook the same recipe

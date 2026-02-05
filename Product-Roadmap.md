@@ -1,12 +1,12 @@
 # BetrFood Product Roadmap - Milestones & Epics
 
-This document outlines all features, epics, and milestones required to build BetrFood - a comprehensive food-focused social media platform.
+This document outlines all features, epics, and milestones required to build BetrFood - a comprehensive food-focused social media platform combining Instagram/TikTok-style content with AI-powered meal planning.
 
 ---
 
 ## Overview
 
-**Product Vision**: Create an all-in-one food platform that combines social sharing, community discussions, AI-powered cooking assistance, and intelligent meal planning.
+**Product Vision**: Create an all-in-one food platform that combines social sharing, AI-powered cooking assistance, and intelligent meal planning.
 
 **Target Users**: Home cooks, food enthusiasts, health-conscious individuals, professional chefs, nutritionists, food content creators
 
@@ -207,84 +207,11 @@ This document outlines all features, epics, and milestones required to build Bet
 
 ---
 
-## Milestone 5: Communities & Discussions (Phase 2A)
-
-**Goal**: Build Reddit-style community features for topic-based discussions
-
-### Epic 5.1: Community Creation & Management
-- [ ] Create community interface
-- [ ] Community name and description
-- [ ] Community icon/logo upload
-- [ ] Community banner image
-- [ ] Community rules creation
-- [ ] Community category selection
-- [ ] Public/private/restricted modes
-- [ ] Community settings management
-- [ ] Moderator appointment system
-- [ ] Community deletion
-
-### Epic 5.2: Community Discovery
-- [ ] Browse communities page
-- [ ] Trending communities
-- [ ] Search communities by keyword
-- [ ] Filter by category (cuisines, diets, techniques)
-- [ ] Recommended communities
-- [ ] Recently active communities
-- [ ] Community member count display
-- [ ] Community preview before joining
-
-### Epic 5.3: Community Membership
-- [ ] Join community
-- [ ] Leave community
-- [ ] Member count display
-- [ ] Online member count
-- [ ] Membership list view
-- [ ] Member roles (admin, moderator, member)
-- [ ] Join request system (private communities)
-- [ ] Membership badges
-
-### Epic 5.4: Discussion Threads
-- [ ] Create discussion post
-- [ ] Text post formatting (markdown)
-- [ ] Image attachment in discussions
-- [ ] Video attachment in discussions
-- [ ] Poll creation
-- [ ] Link sharing with preview
-- [ ] Post to multiple communities
-- [ ] Crossposting
-- [ ] Thread flair/tags
-- [ ] Thread sorting (hot, new, top, controversial)
-
-### Epic 5.5: Upvoting & Engagement
-- [ ] Upvote/downvote system
-- [ ] Vote score display
-- [ ] Vote ratio percentage
-- [ ] Comment on discussions
-- [ ] Nested comment threads
-- [ ] Comment upvoting/downvoting
-- [ ] Comment sorting (best, new, old, controversial)
-- [ ] Award system (badges, coins)
-- [ ] Save discussion threads
-
-### Epic 5.6: Community Moderation
-- [ ] Remove posts/comments
-- [ ] Ban users from community
-- [ ] Temporary ban/mute
-- [ ] Approve/reject pending posts
-- [ ] Pin important posts
-- [ ] Lock threads (disable comments)
-- [ ] Report queue management
-- [ ] Moderator actions log
-- [ ] Auto-moderation rules
-- [ ] Spam filtering
-
----
-
-## Milestone 6: Search & Discovery (Phase 2B)
+## Milestone 5: Search & Discovery (Phase 2A)
 
 **Goal**: Implement powerful search and content discovery features
 
-### Epic 6.1: Content Search
+### Epic 5.1: Content Search
 - [ ] Global search bar
 - [ ] Search autocomplete/suggestions
 - [ ] Recent searches history
@@ -296,7 +223,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Search by ingredient
 - [ ] Voice search support
 
-### Epic 6.2: Advanced Filtering
+### Epic 5.2: Advanced Filtering
 - [ ] Filter by cuisine type (Italian, Mexican, Asian, etc.)
 - [ ] Filter by diet type (vegan, keto, gluten-free, etc.)
 - [ ] Filter by cooking time (< 15 min, 30 min, 1 hour+)
@@ -308,22 +235,20 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Multi-filter combinations
 - [ ] Save filter presets
 
-### Epic 6.3: Explore & Trending
+### Epic 5.3: Explore & Trending
 - [ ] Explore page with curated content
 - [ ] Trending hashtags
 - [ ] Trending recipes
 - [ ] Trending users
-- [ ] Trending communities
 - [ ] Featured collections
 - [ ] Seasonal recommendations
 - [ ] Holiday-themed content
 - [ ] Location-based trending
 
-### Epic 6.4: Recommendations Engine
+### Epic 5.4: Recommendations Engine
 - [ ] Personalized content recommendations
 - [ ] Similar recipe suggestions
 - [ ] Related users to follow
-- [ ] Related communities
 - [ ] Based on interaction history
 - [ ] Based on dietary preferences
 - [ ] Based on skill level
@@ -332,11 +257,11 @@ This document outlines all features, epics, and milestones required to build Bet
 
 ---
 
-## Milestone 7: AI Chatbot & Cooking Assistant (Phase 2C)
+## Milestone 6: AI Chatbot & Cooking Assistant (Phase 2B)
 
 **Goal**: Integrate AI-powered cooking assistance and conversational help
 
-### Epic 7.1: AI Chat Interface
+### Epic 6.1: AI Chat Interface
 - [ ] Chat interface design
 - [ ] Message input with rich text
 - [ ] Conversation history
@@ -348,7 +273,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Voice input support
 - [ ] Message timestamps
 
-### Epic 7.2: Recipe Assistance
+### Epic 6.2: Recipe Assistance
 - [ ] Ask for recipe suggestions
 - [ ] Ingredient-based recipe queries ("what can I make with X?")
 - [ ] Dietary-aware recipe suggestions
@@ -359,7 +284,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Recipe step clarification
 - [ ] Cooking technique explanations
 
-### Epic 7.3: Cooking Troubleshooting
+### Epic 6.3: Cooking Troubleshooting
 - [ ] Ask "what went wrong?" questions
 - [ ] Real-time cooking guidance
 - [ ] Temperature and timing advice
@@ -369,7 +294,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Technique troubleshooting
 - [ ] Flavor balancing help
 
-### Epic 7.4: Nutritional Queries
+### Epic 6.4: Nutritional Queries
 - [ ] Ask about nutritional content
 - [ ] Calorie estimation
 - [ ] Macro breakdown requests
@@ -379,7 +304,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Meal timing advice
 - [ ] Supplement recommendations
 
-### Epic 7.5: Shopping & Meal Planning Assistance
+### Epic 6.5: Shopping & Meal Planning Assistance
 - [ ] Generate meal plan via chat
 - [ ] Shopping list creation from chat
 - [ ] Grocery budget optimization
@@ -389,7 +314,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Leftover usage ideas
 - [ ] Weekly menu planning
 
-### Epic 7.6: Conversational Context & Memory
+### Epic 6.6: Conversational Context & Memory
 - [ ] Multi-turn conversations
 - [ ] Context retention within session
 - [ ] Reference previous messages
@@ -401,11 +326,11 @@ This document outlines all features, epics, and milestones required to build Bet
 
 ---
 
-## Milestone 8: Meal Planning & Organization (Phase 2D)
+## Milestone 7: Meal Planning & Organization (Phase 2C)
 
 **Goal**: Enable intelligent meal planning from discovered content
 
-### Epic 8.1: Meal Plan Creation
+### Epic 7.1: Meal Plan Creation
 - [ ] Weekly meal planner calendar
 - [ ] Daily meal slots (breakfast, lunch, dinner, snacks)
 - [ ] Drag-and-drop recipe assignment
@@ -417,7 +342,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Serving size adjustment per meal
 - [ ] Meal prep day designation
 
-### Epic 8.2: Meal Plan Customization
+### Epic 7.2: Meal Plan Customization
 - [ ] Add/remove days
 - [ ] Add/remove meal slots
 - [ ] Swap recipes between days
@@ -429,7 +354,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Family member meal assignments
 - [ ] Guest/party meal planning
 
-### Epic 8.3: Meal Plan Sharing
+### Epic 7.3: Meal Plan Sharing
 - [ ] Share meal plan with users
 - [ ] Export meal plan as PDF
 - [ ] Export to calendar (iCal)
@@ -439,7 +364,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Publish meal plan as post
 - [ ] Subscribe to meal plans
 
-### Epic 8.4: Meal Plan Analytics
+### Epic 7.4: Meal Plan Analytics
 - [ ] Weekly nutritional summary
 - [ ] Calorie tracking per day
 - [ ] Macro distribution charts
@@ -452,11 +377,11 @@ This document outlines all features, epics, and milestones required to build Bet
 
 ---
 
-## Milestone 9: Shopping List & Inventory (Phase 2E)
+## Milestone 8: Shopping List & Inventory (Phase 2D)
 
 **Goal**: Auto-generate shopping lists and manage pantry inventory
 
-### Epic 9.1: Shopping List Generation
+### Epic 8.1: Shopping List Generation
 - [ ] Auto-generate from meal plan
 - [ ] Auto-generate from single recipe
 - [ ] Manual item addition
@@ -468,7 +393,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Brand preferences
 - [ ] Substitution suggestions
 
-### Epic 9.2: Shopping List Management
+### Epic 8.2: Shopping List Management
 - [ ] Check off items as purchased
 - [ ] Remove items from list
 - [ ] Edit item quantities
@@ -480,7 +405,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Collaborative list editing
 - [ ] List history/archive
 
-### Epic 9.3: Store Integration
+### Epic 8.3: Store Integration
 - [ ] Store selection for shopping
 - [ ] Price estimation per store
 - [ ] Store availability checking
@@ -492,7 +417,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Delivery service integration
 - [ ] Receipt scanning
 
-### Epic 9.4: Pantry Inventory Management
+### Epic 8.4: Pantry Inventory Management
 - [ ] Add items to pantry
 - [ ] Quantity tracking
 - [ ] Expiration date tracking
@@ -504,7 +429,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Use-before-expiry reminders
 - [ ] Inventory history
 
-### Epic 9.5: Budget Tracking
+### Epic 8.5: Budget Tracking
 - [ ] Set shopping budget
 - [ ] Track spending per trip
 - [ ] Monthly budget overview
@@ -517,11 +442,11 @@ This document outlines all features, epics, and milestones required to build Bet
 
 ---
 
-## Milestone 10: Notifications & Activity (Phase 3A)
+## Milestone 9: Notifications & Activity (Phase 3A)
 
 **Goal**: Keep users engaged with timely, relevant notifications
 
-### Epic 10.1: Push Notifications
+### Epic 9.1: Push Notifications
 - [ ] New follower notifications
 - [ ] Like notifications
 - [ ] Comment notifications
@@ -533,7 +458,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Community post notifications
 - [ ] AI chatbot response notifications
 
-### Epic 10.2: In-App Notifications
+### Epic 9.2: In-App Notifications
 - [ ] Notification center/inbox
 - [ ] Notification badges
 - [ ] Grouped notifications
@@ -545,7 +470,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Notification sounds
 - [ ] Haptic feedback settings
 
-### Epic 10.3: Email Notifications
+### Epic 9.3: Email Notifications
 - [ ] Weekly digest emails
 - [ ] New follower emails
 - [ ] Comment reply emails
@@ -557,7 +482,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Trending content summary
 - [ ] Email preference management
 
-### Epic 10.4: Activity Feed
+### Epic 9.4: Activity Feed
 - [ ] Personal activity log
 - [ ] Followed users activity
 - [ ] Community activity
@@ -569,11 +494,11 @@ This document outlines all features, epics, and milestones required to build Bet
 
 ---
 
-## Milestone 11: Direct Messaging & Social Features (Phase 3B)
+## Milestone 10: Direct Messaging & Social Features (Phase 3B)
 
 **Goal**: Enable private communication between users
 
-### Epic 11.1: Direct Messaging
+### Epic 10.1: Direct Messaging
 - [ ] Send text messages
 - [ ] Send photos/videos
 - [ ] Send recipes via DM
@@ -585,7 +510,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Read receipts
 - [ ] Message search
 
-### Epic 11.2: Conversation Management
+### Epic 10.2: Conversation Management
 - [ ] Create new conversation
 - [ ] Group chats (multiple users)
 - [ ] Name group chats
@@ -597,7 +522,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Pin conversations
 - [ ] Conversation sorting
 
-### Epic 11.3: Message Media & Sharing
+### Epic 10.3: Message Media & Sharing
 - [ ] Share posts to DM
 - [ ] Share recipes to DM
 - [ ] Share meal plans to DM
@@ -608,7 +533,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Media gallery view
 - [ ] Download shared media
 
-### Epic 11.4: Message Privacy & Security
+### Epic 10.4: Message Privacy & Security
 - [ ] Message encryption
 - [ ] Disappearing messages
 - [ ] Screenshot detection
@@ -620,11 +545,11 @@ This document outlines all features, epics, and milestones required to build Bet
 
 ---
 
-## Milestone 12: Settings & Account Management (Phase 3C)
+## Milestone 11: Settings & Account Management (Phase 3C)
 
 **Goal**: Comprehensive app settings and account controls
 
-### Epic 12.1: Account Settings
+### Epic 11.1: Account Settings
 - [ ] Edit email address
 - [ ] Change password
 - [ ] Link social accounts
@@ -636,7 +561,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Account deactivation
 - [ ] Account deletion
 
-### Epic 12.2: Privacy Settings
+### Epic 11.2: Privacy Settings
 - [ ] Profile visibility (public/private)
 - [ ] Post visibility defaults
 - [ ] Story visibility settings
@@ -648,7 +573,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Search visibility
 - [ ] Data sharing preferences
 
-### Epic 12.3: Notification Settings
+### Epic 11.3: Notification Settings
 - [ ] Enable/disable push notifications
 - [ ] Notification preferences by type
 - [ ] Quiet hours schedule
@@ -659,7 +584,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Notification grouping
 - [ ] Priority notifications
 
-### Epic 12.4: Content Preferences
+### Epic 11.4: Content Preferences
 - [ ] Feed algorithm preferences
 - [ ] Content filtering
 - [ ] Sensitive content warnings
@@ -671,7 +596,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Autoplay videos
 - [ ] Data saver mode
 
-### Epic 12.5: App Settings
+### Epic 11.5: App Settings
 - [ ] Theme selection (light/dark/auto)
 - [ ] Font size adjustment
 - [ ] Display mode preferences
@@ -685,11 +610,11 @@ This document outlines all features, epics, and milestones required to build Bet
 
 ---
 
-## Milestone 13: Legal, Help & Support (Phase 3D)
+## Milestone 12: Legal, Help & Support (Phase 3D)
 
 **Goal**: Compliance, user support, and help resources
 
-### Epic 13.1: Legal & Compliance
+### Epic 12.1: Legal & Compliance
 - [ ] Terms of Service page
 - [ ] Privacy Policy page
 - [ ] Cookie Policy page
@@ -701,7 +626,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Parental consent flow
 - [ ] Data processing agreements
 
-### Epic 13.2: Help & Documentation
+### Epic 12.2: Help & Documentation
 - [ ] Help Center homepage
 - [ ] FAQ section
 - [ ] Getting started guide
@@ -713,7 +638,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Keyboard shortcuts
 - [ ] Glossary of terms
 
-### Epic 13.3: Customer Support
+### Epic 12.3: Customer Support
 - [ ] Contact support form
 - [ ] Email support
 - [ ] Live chat support
@@ -725,7 +650,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Feature request form
 - [ ] Rate support experience
 
-### Epic 13.4: About & Information
+### Epic 12.4: About & Information
 - [ ] About BetrFood page
 - [ ] Team/company info
 - [ ] Careers page
@@ -738,11 +663,11 @@ This document outlines all features, epics, and milestones required to build Bet
 
 ---
 
-## Milestone 14: Advanced Features & Gamification (Phase 3E)
+## Milestone 13: Advanced Features & Gamification (Phase 3E)
 
 **Goal**: Enhance engagement through gamification and advanced features
 
-### Epic 14.1: Achievements & Badges
+### Epic 13.1: Achievements & Badges
 - [ ] Achievement system design
 - [ ] Post milestone badges (10, 50, 100 posts)
 - [ ] Follower milestone badges
@@ -754,7 +679,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Achievement notifications
 - [ ] Badge display on profile
 
-### Epic 14.2: Leaderboards & Competition
+### Epic 13.2: Leaderboards & Competition
 - [ ] Global leaderboards
 - [ ] Community leaderboards
 - [ ] Weekly top creators
@@ -766,7 +691,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Prizes/rewards system
 - [ ] Leaderboard categories
 
-### Epic 14.3: User Levels & Progression
+### Epic 13.3: User Levels & Progression
 - [ ] User level system (1-100)
 - [ ] XP/points earning mechanics
 - [ ] Level-up notifications
@@ -777,7 +702,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Cooking mastery tracks
 - [ ] Cuisine expertise levels
 
-### Epic 14.4: Collections & Curation
+### Epic 13.4: Collections & Curation
 - [ ] Create recipe collections
 - [ ] Public/private collections
 - [ ] Collaborative collections
@@ -789,7 +714,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Collection cover images
 - [ ] Collection descriptions
 
-### Epic 14.5: Events & Challenges
+### Epic 13.5: Events & Challenges
 - [ ] Create cooking events
 - [ ] Virtual cook-alongs
 - [ ] Event calendar
@@ -803,11 +728,11 @@ This document outlines all features, epics, and milestones required to build Bet
 
 ---
 
-## Milestone 15: Analytics & Insights (Phase 3F)
+## Milestone 14: Analytics & Insights (Phase 3F)
 
 **Goal**: Provide users and creators with performance insights
 
-### Epic 15.1: Personal Insights
+### Epic 14.1: Personal Insights
 - [ ] Cooking frequency tracking
 - [ ] Recipe variety analysis
 - [ ] Nutritional trends
@@ -819,7 +744,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Health metric correlations
 - [ ] Personalized recommendations
 
-### Epic 15.2: Creator Analytics
+### Epic 14.2: Creator Analytics
 - [ ] Post performance metrics (views, likes, shares)
 - [ ] Follower growth charts
 - [ ] Engagement rate tracking
@@ -831,7 +756,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Traffic sources
 - [ ] Content reach analytics
 
-### Epic 15.3: Community Insights
+### Epic 14.3: Community Insights
 - [ ] Community growth metrics
 - [ ] Member activity levels
 - [ ] Post frequency tracking
@@ -842,7 +767,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Community health score
 - [ ] Moderation statistics
 
-### Epic 15.4: Recipe Analytics
+### Epic 14.4: Recipe Analytics
 - [ ] Recipe view count
 - [ ] Recipe save count
 - [ ] Recipe completion rate
@@ -855,11 +780,11 @@ This document outlines all features, epics, and milestones required to build Bet
 
 ---
 
-## Milestone 16: Integration & Export (Phase 3G)
+## Milestone 15: Integration & Export (Phase 3G)
 
 **Goal**: Connect with external services and enable data portability
 
-### Epic 16.1: Calendar Integration
+### Epic 15.1: Calendar Integration
 - [ ] Export meal plans to calendar
 - [ ] Google Calendar sync
 - [ ] Apple Calendar sync
@@ -869,7 +794,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Cooking session blocking
 - [ ] Calendar view within app
 
-### Epic 16.2: Fitness & Health App Integration
+### Epic 15.2: Fitness & Health App Integration
 - [ ] Apple Health integration
 - [ ] Google Fit integration
 - [ ] MyFitnessPal sync
@@ -880,7 +805,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Water intake tracking
 - [ ] Sleep data correlation
 
-### Epic 16.3: Grocery Delivery Services
+### Epic 15.3: Grocery Delivery Services
 - [ ] Instacart integration
 - [ ] Amazon Fresh integration
 - [ ] Walmart Grocery integration
@@ -890,7 +815,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Delivery scheduling
 - [ ] Order tracking
 
-### Epic 16.4: Social Media Sharing
+### Epic 15.4: Social Media Sharing
 - [ ] Share to Instagram
 - [ ] Share to Facebook
 - [ ] Share to Twitter/X
@@ -900,7 +825,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Social preview customization
 - [ ] Share tracking analytics
 
-### Epic 16.5: Data Export & Backup
+### Epic 15.5: Data Export & Backup
 - [ ] Export all user data (GDPR)
 - [ ] Export recipes as PDF
 - [ ] Export meal plans as PDF
@@ -912,11 +837,11 @@ This document outlines all features, epics, and milestones required to build Bet
 
 ---
 
-## Milestone 17: Performance & Infrastructure (Ongoing)
+## Milestone 16: Performance & Infrastructure (Ongoing)
 
 **Goal**: Ensure scalability, performance, and reliability
 
-### Epic 17.1: Performance Optimization
+### Epic 16.1: Performance Optimization
 - [ ] Image compression and CDN
 - [ ] Video transcoding and streaming
 - [ ] Lazy loading implementation
@@ -928,7 +853,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Bundle size optimization
 - [ ] Render performance profiling
 
-### Epic 17.2: Offline Support
+### Epic 16.2: Offline Support
 - [ ] Offline mode implementation
 - [ ] Content caching
 - [ ] Offline post drafting
@@ -938,7 +863,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Progressive Web App (PWA)
 - [ ] Service worker implementation
 
-### Epic 17.3: Security & Safety
+### Epic 16.3: Security & Safety
 - [ ] Input validation and sanitization
 - [ ] SQL injection prevention
 - [ ] XSS attack prevention
@@ -950,7 +875,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Password hashing (bcrypt)
 - [ ] API authentication (JWT)
 
-### Epic 17.4: Monitoring & Logging
+### Epic 16.4: Monitoring & Logging
 - [ ] Error tracking (Sentry)
 - [ ] Performance monitoring (New Relic)
 - [ ] User analytics (Mixpanel/Amplitude)
@@ -962,7 +887,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Alert system
 - [ ] Dashboard for metrics
 
-### Epic 17.5: Testing & QA
+### Epic 16.5: Testing & QA
 - [ ] Unit tests (85%+ coverage)
 - [ ] Integration tests
 - [ ] End-to-end tests
@@ -976,11 +901,11 @@ This document outlines all features, epics, and milestones required to build Bet
 
 ---
 
-## Milestone 18: Monetization & Business (Future)
+## Milestone 17: Monetization & Business (Future)
 
 **Goal**: Implement revenue streams and business features
 
-### Epic 18.1: Premium Subscriptions
+### Epic 17.1: Premium Subscriptions
 - [ ] Premium membership tiers
 - [ ] Subscription payment processing
 - [ ] Premium feature gating
@@ -992,7 +917,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Family plan option
 - [ ] Subscription management
 
-### Epic 18.2: Creator Monetization
+### Epic 17.2: Creator Monetization
 - [ ] Creator fund program
 - [ ] Tips/donations to creators
 - [ ] Paid content/recipes
@@ -1004,7 +929,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Affiliate links
 - [ ] Brand partnerships
 
-### Epic 18.3: Advertising
+### Epic 17.3: Advertising
 - [ ] Ad placement system
 - [ ] Sponsored posts
 - [ ] Native advertising
@@ -1015,7 +940,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Ad-free tier
 - [ ] Brand safe content filtering
 
-### Epic 18.4: E-Commerce
+### Epic 17.4: E-Commerce
 - [ ] Ingredient marketplace
 - [ ] Cooking equipment store
 - [ ] Cookbooks and recipe books
@@ -1027,7 +952,7 @@ This document outlines all features, epics, and milestones required to build Bet
 - [ ] Order fulfillment
 - [ ] Customer support for purchases
 
-### Epic 18.5: Professional Tools
+### Epic 17.5: Professional Tools
 - [ ] Chef/Restaurant accounts
 - [ ] Nutritionist verification
 - [ ] Professional profile badges
@@ -1051,28 +976,27 @@ This document outlines all features, epics, and milestones required to build Bet
 - Milestone 4: User Profiles & Social Graph ✓
 
 ### Phase 2 (Core Features - Months 7-12)
-**Focus**: Communities + AI + Meal Planning
-- Milestone 5: Communities & Discussions ✓
-- Milestone 6: Search & Discovery ✓
-- Milestone 7: AI Chatbot & Cooking Assistant ✓
-- Milestone 8: Meal Planning & Organization ✓
-- Milestone 9: Shopping List & Inventory ✓
+**Focus**: Search + AI + Meal Planning
+- Milestone 5: Search & Discovery ✓
+- Milestone 6: AI Chatbot & Cooking Assistant ✓
+- Milestone 7: Meal Planning & Organization ✓
+- Milestone 8: Shopping List & Inventory ✓
 
 ### Phase 3 (Advanced Features - Months 13-18)
 **Focus**: Engagement + Analytics + Integrations
-- Milestone 10: Notifications & Activity ✓
-- Milestone 11: Direct Messaging & Social Features ✓
-- Milestone 12: Settings & Account Management ✓
-- Milestone 13: Legal, Help & Support ✓
-- Milestone 14: Advanced Features & Gamification ✓
-- Milestone 15: Analytics & Insights ✓
-- Milestone 16: Integration & Export ✓
+- Milestone 9: Notifications & Activity ✓
+- Milestone 10: Direct Messaging & Social Features ✓
+- Milestone 11: Settings & Account Management ✓
+- Milestone 12: Legal, Help & Support ✓
+- Milestone 13: Advanced Features & Gamification ✓
+- Milestone 14: Analytics & Insights ✓
+- Milestone 15: Integration & Export ✓
 
 ### Ongoing (Throughout)
-- Milestone 17: Performance & Infrastructure ✓
+- Milestone 16: Performance & Infrastructure ✓
 
 ### Future/Post-Launch
-- Milestone 18: Monetization & Business ✓
+- Milestone 17: Monetization & Business ✓
 
 ---
 
@@ -1094,13 +1018,6 @@ This document outlines all features, epics, and milestones required to build Bet
 - Comment/like ratios
 - Share rate
 - Video completion rate
-
-### Community Health
-- Communities created
-- Active communities
-- Posts per community
-- Average community size
-- Moderation action rate
 
 ### AI Usage
 - Chatbot conversations started
@@ -1169,11 +1086,12 @@ This document outlines all features, epics, and milestones required to build Bet
 
 ## Estimated Effort
 
-**Total Epics**: 75+
-**Total User Stories**: 800+
+**Total Milestones**: 17
+**Total Epics**: 65+
+**Total User Stories**: 700+
 **Development Timeline**: 18-24 months (with team of 5-8)
-**UI Screens**: 77 unique pages
-**API Endpoints**: ~200 estimated
+**UI Screens**: 60+ unique pages
+**API Endpoints**: ~180 estimated
 
 ---
 
