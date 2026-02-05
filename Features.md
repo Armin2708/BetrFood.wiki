@@ -3,6 +3,8 @@
 ## Overview
 BetrFood is a social media platform dedicated to food content, combining Instagram/TikTok-style posts with community discussions, AI-powered meal planning, and personalized dietary management.
 
+> **Note**: This document provides a high-level feature overview. For detailed implementation breakdown with milestones, epics, and user stories, see the [Product Roadmap](Product-Roadmap).
+
 ---
 
 ## 1. Content Posting & Feed
@@ -260,3 +262,13 @@ BetrFood is a social media platform dedicated to food content, combining Instagr
 - Restaurant reservation integration
 - Nutrition tracking dashboard
 - Community challenges and events
+
+---
+
+## Related Documentation
+
+- **[Product Roadmap](Product-Roadmap)** - Detailed milestones, epics (75+), and 18-24 month timeline
+- **[UI Pages](UI-Pages)** - All 77 screen specifications
+- **[Design System](Design-System)** - UI standards and component library
+- **[Design Screens](Design-Screens)** - Interactive HTML prototypes
+- **[Home](Home)** - Wiki overview

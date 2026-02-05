@@ -644,3 +644,13 @@ Screens: 42-43, 61-75
 - Profile → Edit profile → Dietary preferences
 - Post → Create meal plan → Meal plan detail → Shopping list → Cooking mode
 - AI Chatbot → Context chat → Save to meal plan
+
+---
+
+## Related Documentation
+
+- **[Design System](Design-System)** - UI standards, colors, typography, and components for implementing these screens
+- **[Design Screens](Design-Screens)** - Interactive HTML prototypes of key screens
+- **[Product Roadmap](Product-Roadmap)** - Implementation timeline and feature priorities
+- **[Features](Features)** - Feature specifications and functionality
+- **[Home](Home)** - Wiki overview

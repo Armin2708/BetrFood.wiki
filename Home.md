@@ -9,8 +9,10 @@ This wiki contains comprehensive documentation for the BetrFood project:
 ### Core Documentation
 
 - **[Feature Specifications](Features)** - Complete list of features and functionality
+- **[Product Roadmap](Product-Roadmap)** - 18 milestones, 75+ epics, full development plan
 - **[UI Pages](UI-Pages)** - Detailed mobile app screen specifications (77+ screens)
 - **[Design Screens](Design-Screens)** - Interactive HTML design mockups
+- **[Design System](Design-System)** - UI standards, colors, typography, components
 
 ## Quick Links
 
@@ -33,20 +35,31 @@ This wiki contains comprehensive documentation for the BetrFood project:
 
 ## Development Phases
 
-### Phase 1 - MVP (Essential)
-Core authentication, feed, search, profiles, AI chatbot, and basic meal planning
+See the complete [Product Roadmap](Product-Roadmap) for detailed milestones and timelines.
 
-### Phase 2 - Core Features
-Content creation, dietary preferences, communities, and enhanced meal planning
+### Phase 1 - MVP (Months 1-6)
+Foundation, authentication, health profiles, social feed, user profiles, basic interactions
 
-### Phase 3 - Enhanced Features
-Advanced AI features, analytics, and premium functionality
+### Phase 2 - Core Features (Months 7-12)
+Communities & discussions, search & discovery, AI chatbot, meal planning, shopping lists
+
+### Phase 3 - Advanced Features (Months 13-18)
+Notifications, messaging, settings, gamification, analytics, integrations, monetization
 
 ## Getting Started
 
-1. Review the [Feature Specifications](Features) to understand the full scope
-2. Check the [UI Pages](UI-Pages) for detailed screen layouts
-3. Explore the [Design Screens](Design-Screens) for visual mockups
+### For Product Managers & Stakeholders
+1. Review the [Feature Specifications](Features) for high-level features
+2. Study the [Product Roadmap](Product-Roadmap) for milestones, epics, and timeline
+
+### For Designers & Developers
+3. Check the [Design System](Design-System) for UI standards and components
+4. Explore the [Design Screens](Design-Screens) for interactive HTML prototypes
+5. Review the [UI Pages](UI-Pages) for all 77 screen specifications
+
+### For Everyone
+6. Start with this overview to understand the platform vision
+7. Dive into specific sections based on your role
 
 ## Contributing
 
