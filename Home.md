@@ -23,8 +23,6 @@ This wiki contains comprehensive documentation for the BetrFood project:
 3. **Social Features** - Follow users, engage with content, and build your network
 4. **AI Chatbot** - Get food information, recipe suggestions, and cooking help
 5. **Profile Management** - Customize your profile and dietary preferences
-6. **AI Meal Planning** - Generate personalized meal plans from posts
-7. **Shopping Lists** - Auto-generate shopping lists from meal plans
 
 ### Technical Stack
 
